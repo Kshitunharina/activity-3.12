@@ -1,0 +1,1 @@
+HF_API_KEY="your api token"
